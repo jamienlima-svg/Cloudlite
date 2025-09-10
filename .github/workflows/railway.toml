@@ -1,0 +1,6 @@
+[build]
+builder = "DOCKERFILE"
+
+[deploy]
+startCommand = "/bin/bash /start.sh"
+restartPolicyType = "always"
